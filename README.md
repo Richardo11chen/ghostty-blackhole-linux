@@ -1,5 +1,7 @@
 # Ghostty Blackhole (Linux)
 
+> **[English](README.md)** · [中文](README.zh-CN.md)
+
 A real-time ray-traced Schwarzschild black hole inside your [Ghostty](https://ghostty.org) terminal. It grows as **Claude Code's context window** fills up—a fresh session is a quiet hole in the corner, a full one swallows half your screen.
 
 Fork of [s0xDk/ghostty-blackhole](https://github.com/s0xDk/ghostty-blackhole), adapted for **Linux (X11)** and **Claude Code TUI**.
@@ -27,7 +29,7 @@ Everything else—the Schwarzschild geodesic integration, gravitational lensing,
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USER/ghostty-blackhole-linux.git ~/ghostty-blackhole-linux
+git clone https://github.com/Richardo11chen/ghostty-blackhole-linux.git ~/ghostty-blackhole-linux
 ```
 
 ### 1. Ghostty shader
@@ -70,10 +72,10 @@ Open Ghostty, start `claude`. The black hole appears in the top-right corner and
 
 ```
 context fill %  ──→  claude-token.py  ──→  OSC 4 palette 251  ──→  blackhole.glsl
-                                                                    │
-                                                    hole size ∝ fill%
-                                                    drift speed ∝ fill%
-                                                    roam box expands left+down
+                                                                          │
+                                                                hole size ∝ fill%
+                                                              drift speed ∝ fill%
+                                                              roam box expands left+down
 ```
 
 No files, no reloads, no hitching. Data rides on the terminal palette; the shader decodes it every frame.
@@ -83,6 +85,8 @@ No files, no reloads, no hitching. Data rides on the terminal palette; the shade
 The disk look cycles through 8 presets every 20 minutes (set `LOOK_CYCLE` to `0` to disable):
 
 Inferno → Gargantua → M87* donut → Face-on ember → Quasar → Blazar → Pure lens → (loop)
+
+![presets-grid](presets-grid.png)
 
 ## Tuning
 

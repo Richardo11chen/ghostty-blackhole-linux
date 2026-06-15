@@ -1,5 +1,7 @@
 # Ghostty Blackhole (Linux)
 
+> [English](README.md) · **[中文](README.zh-CN.md)**
+
 在你的 [Ghostty](https://ghostty.org) 终端中实时光线追踪 Schwarzschild 黑洞。它随着 **Claude Code 的上下文窗口** 填满而逐渐变大——新会话只是一个安静的角落黑洞，而满载的会话则会吞噬半个屏幕。
 
 这是 [s0xDk/ghostty-blackhole](https://github.com/s0xDk/ghostty-blackhole) 的一个分支，适配了 **Linux (X11)** 和 **Claude Code TUI**。
@@ -83,6 +85,8 @@ custom-shader-animation = true
 吸积盘外观每 20 分钟循环切换 8 种预设（将 `LOOK_CYCLE` 设为 `0` 可禁用）：
 
 烈焰 → 卡冈图雅 → M87* 甜甜圈 → 正对余烬 → 类星体 → 耀变体 → 纯透镜 → （循环）
+
+![预设网格图](presets-grid.png)
 
 ## 调参
 
